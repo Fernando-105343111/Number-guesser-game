@@ -1,0 +1,14 @@
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\SampleApp.exe.config
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\SampleApp.exe
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\SampleApp.pdb
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\Figgle.dll
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\Newtonsoft.Json.dll
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\Figgle.xml
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\Newtonsoft.Json.xml
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\obj\Release\SampleApp.csproj.AssemblyReference.cache
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\obj\Release\SampleApp.csproj.CoreCompileInputs.cache
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\obj\Release\SampleApp.csproj.Up2Date
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\obj\Release\SampleApp.exe
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\obj\Release\SampleApp.pdb
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\Figgle.Fonts.dll
+C:\Users\ferna\OneDrive - Swinburne University\Documents\Uni\Year 3\Semester 2\Software Deployment and Evolution\Week 1 - 3\SampleApp\bin\Release\Figgle.Fonts.xml
